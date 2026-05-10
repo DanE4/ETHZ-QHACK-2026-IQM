@@ -1,0 +1,215 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-05-10T07:09:58.745219+00:00",
+  "backend": "sirius",
+  "N": 12,
+  "selection_policy": "prefer_largest_then_cost",
+  "cost": -48.89578059260161,
+  "layout_type": "custom",
+  "rejected": false,
+  "rejection_reasons": [],
+  "calibration_sha256": "1a4bbd9fc0573e896e6582a725b28487e1dda8b320a053c5ab443e34976f2eac",
+  "calibration_source_path": "/Users/daniel_eros/IT/Q/eth-qhack26-prep/ETHZ-QHACK26/final-1/qpus/Sirius/sirius_callibration.json",
+  "calibration_created_timestamp": "2026-05-09T05:52:57.463139Z",
+  "calibration_end_timestamp": "2026-05-09T05:52:57.526718Z",
+  "topology_source": "calibration",
+  "backend_edges_count": 0,
+  "calibration_edges_count": 15,
+  "graph_family": "star",
+  "logical_graph": {
+    "color_classes": [
+      [
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ]
+    ],
+    "family": "star",
+    "is_connected": true,
+    "is_star_like": true,
+    "is_two_colorable": true,
+    "name": "star_12",
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "logical_to_physical": {
+    "0": "QB10",
+    "1": "QB1",
+    "2": "QB3",
+    "3": "QB20",
+    "4": "QB4",
+    "5": "QB5",
+    "6": "QB11",
+    "7": "QB13",
+    "8": "QB21",
+    "9": "QB19",
+    "10": "QB15",
+    "11": "QB8"
+  },
+  "selected_physical_qubits": [
+    "QB10",
+    "QB1",
+    "QB3",
+    "QB20",
+    "QB4",
+    "QB5",
+    "QB11",
+    "QB13",
+    "QB21",
+    "QB19",
+    "QB15",
+    "QB8"
+  ],
+  "selected_physical_couplers": [
+    [
+      "QB10",
+      "QB1"
+    ],
+    [
+      "QB10",
+      "QB3"
+    ],
+    [
+      "QB10",
+      "QB20"
+    ],
+    [
+      "QB10",
+      "QB4"
+    ],
+    [
+      "QB10",
+      "QB5"
+    ],
+    [
+      "QB10",
+      "QB11"
+    ],
+    [
+      "QB10",
+      "QB13"
+    ],
+    [
+      "QB10",
+      "QB21"
+    ],
+    [
+      "QB10",
+      "QB19"
+    ],
+    [
+      "QB10",
+      "QB15"
+    ],
+    [
+      "QB10",
+      "QB8"
+    ]
+  ],
+  "score_components": {
+    "edge_cost": 0.6384778469349452,
+    "readout_cost": 0.600268397469035,
+    "qnd_cost": 1.2408908605575557,
+    "readout_bias_cost": 0.16949999999999998,
+    "logical_cz_layers": 11.0,
+    "estimated_cz_depth": 11.0,
+    "mean_stabilizer_weight": 2.8333333333333335,
+    "max_stabilizer_weight": 12.0,
+    "bad_edge_penalty": 0.0,
+    "min_cz_fidelity": 0.9346854139475352,
+    "mean_cz_fidelity": 0.9445897030955507,
+    "product_cz_fidelity": 0.5339941584448333,
+    "conservative_product_cz_fidelity": 0.5280956549876209,
+    "min_readout_fidelity": 0.9801,
+    "mean_readout_fidelity": 0.9832541666666667,
+    "product_readout_fidelity": 0.8165378392859567,
+    "conservative_product_readout_fidelity": 0.807545801945929,
+    "one_qubit_product_fidelity": 0.988065780494209,
+    "decoherence_survival_proxy": 1.0,
+    "expected_stabilizer_witness_proxy": 0.42137194490417984,
+    "weakest_edge": "QB10__QB15",
+    "weakest_edge_fidelity": 0.9346854139475352,
+    "weakest_qubit": "QB4",
+    "weakest_readout_fidelity": 0.9801
+  },
+  "score_summary": {
+    "min_cz_fidelity": 0.9346854139475352,
+    "mean_cz_fidelity": 0.9445897030955507,
+    "min_readout_fidelity": 0.9801,
+    "mean_readout_fidelity": 0.9832541666666667,
+    "expected_stabilizer_witness_proxy": 0.42137194490417984,
+    "expected_graph_fidelity_proxy": null,
+    "logical_cz_layers": 11.0,
+    "witness_standard_error_proxy": null,
+    "witness_z_margin_proxy": null
+  }
+}

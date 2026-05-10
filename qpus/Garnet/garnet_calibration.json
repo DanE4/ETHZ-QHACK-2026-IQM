@@ -1,0 +1,3601 @@
+{
+  "created_timestamp": "2026-05-10T02:44:12.426765Z",
+  "describes_id": "a4a24ba0-6195-435f-abad-d27ae0089793",
+  "dut_label": "M194_F0W2114_P08_B15",
+  "end_timestamp": "2026-05-10T02:44:12.494353Z",
+  "invalid": false,
+  "observation_set_id": "92d64fd6-4961-4b27-9468-f6d5a30f6d27",
+  "observation_set_type": "quality-metric-set",
+  "observations": [
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB15.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620906,
+      "uncertainty": 0.0009181117981487864,
+      "unit": "",
+      "value": 0.9829
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB3.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620907,
+      "uncertainty": 0.002044425230816722,
+      "unit": "",
+      "value": 0.0426
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB17.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620908,
+      "uncertainty": 0.0010277821620849434,
+      "unit": "",
+      "value": 0.97795
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB12.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620909,
+      "uncertainty": 0.0018336723735171451,
+      "unit": "",
+      "value": 0.9262
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB11.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620910,
+      "uncertainty": 0.000968080478007898,
+      "unit": "",
+      "value": 0.9811
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB4.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620911,
+      "uncertainty": 0.0021015350545732048,
+      "unit": "",
+      "value": 0.0465
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB18.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620912,
+      "uncertainty": 0.0011304603697166909,
+      "unit": "",
+      "value": 0.97425
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB20.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620913,
+      "uncertainty": 0.0013957256794943636,
+      "unit": "",
+      "value": 0.0201
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB5.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620914,
+      "uncertainty": 0.0017268372157212756,
+      "unit": "",
+      "value": 0.031
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB20.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620915,
+      "uncertainty": 0.0008757999446791492,
+      "unit": "",
+      "value": 0.98425
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB5.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620916,
+      "uncertainty": 0.0009941046856342655,
+      "unit": "",
+      "value": 0.9796
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB14.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620917,
+      "uncertainty": 0.0008651204502264403,
+      "unit": "",
+      "value": 0.98465
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB2.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620918,
+      "uncertainty": 0.0007573030040875316,
+      "unit": "",
+      "value": 0.0059
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB4.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620919,
+      "uncertainty": 0.0011172085640112149,
+      "unit": "",
+      "value": 0.9739
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB17.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620920,
+      "uncertainty": 0.0011538586726284985,
+      "unit": "",
+      "value": 0.0132
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB6.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620921,
+      "uncertainty": 0.0023035787079238265,
+      "unit": "",
+      "value": 0.0562
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB7.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620922,
+      "uncertainty": 0.001051148950196879,
+      "unit": "",
+      "value": 0.97765
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB13.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620923,
+      "uncertainty": 0.0010964783014724914,
+      "unit": "",
+      "value": 0.0125
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB10.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620924,
+      "uncertainty": 0.0014235464985731952,
+      "unit": "",
+      "value": 0.021
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB7.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620925,
+      "uncertainty": 0.0016900131365169928,
+      "unit": "",
+      "value": 0.029
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB11.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620926,
+      "uncertainty": 0.0011960574808929543,
+      "unit": "",
+      "value": 0.0145
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB11.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620927,
+      "uncertainty": 0.00152255238005134,
+      "unit": "",
+      "value": 0.0233
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB10.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620928,
+      "uncertainty": 0.0011018603815366084,
+      "unit": "",
+      "value": 0.0123
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB13.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620929,
+      "uncertainty": 0.0013619737295557522,
+      "unit": "",
+      "value": 0.0192
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB6.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620930,
+      "uncertainty": 0.0010136489325205252,
+      "unit": "",
+      "value": 0.0104
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB7.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620931,
+      "uncertainty": 0.001250404758628181,
+      "unit": "",
+      "value": 0.0157
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB12.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620932,
+      "uncertainty": 0.0015813747152398762,
+      "unit": "",
+      "value": 0.0263
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB8.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620933,
+      "uncertainty": 0.0008223770094062703,
+      "unit": "",
+      "value": 0.9863
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB18.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620934,
+      "uncertainty": 0.0012285326473480468,
+      "unit": "",
+      "value": 0.0148
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB4.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620935,
+      "uncertainty": 0.000759058835927756,
+      "unit": "",
+      "value": 0.0057
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB6.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620936,
+      "uncertainty": 0.0012583678935430614,
+      "unit": "",
+      "value": 0.9667
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB19.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620937,
+      "uncertainty": 0.0016334520940633672,
+      "unit": "",
+      "value": 0.0269
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB13.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620938,
+      "uncertainty": 0.0008742478346555977,
+      "unit": "",
+      "value": 0.98415
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB8.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620939,
+      "uncertainty": 0.0014253484985785065,
+      "unit": "",
+      "value": 0.0204
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB17.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620940,
+      "uncertainty": 0.0017011627947965489,
+      "unit": "",
+      "value": 0.0309
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB1.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620941,
+      "uncertainty": 0.0011805989570976257,
+      "unit": "",
+      "value": 0.96945
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB5.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620942,
+      "uncertainty": 0.0009853982618210771,
+      "unit": "",
+      "value": 0.0098
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB19.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620943,
+      "uncertainty": 0.0011083529707633757,
+      "unit": "",
+      "value": 0.97555
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB9.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620944,
+      "uncertainty": 0.001679466340835684,
+      "unit": "",
+      "value": 0.0289
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB2.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620945,
+      "uncertainty": 0.0013029178307168883,
+      "unit": "",
+      "value": 0.0175
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB19.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620946,
+      "uncertainty": 0.001498539117807741,
+      "unit": "",
+      "value": 0.022
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB20.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620947,
+      "uncertainty": 0.0010583250918314278,
+      "unit": "",
+      "value": 0.0114
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB14.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620948,
+      "uncertainty": 0.0011301206970938964,
+      "unit": "",
+      "value": 0.0129
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB3.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620949,
+      "uncertainty": 0.0010699247957683762,
+      "unit": "",
+      "value": 0.9767
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB15.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620950,
+      "uncertainty": 0.0008905292752066043,
+      "unit": "",
+      "value": 0.0082
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB2.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620951,
+      "uncertainty": 0.0007535089106307903,
+      "unit": "",
+      "value": 0.9883
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB16.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620952,
+      "uncertainty": 0.0011454518758987652,
+      "unit": "",
+      "value": 0.0138
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB9.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620953,
+      "uncertainty": 0.0009992393081739732,
+      "unit": "",
+      "value": 0.9796
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB18.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620954,
+      "uncertainty": 0.0018980174194142664,
+      "unit": "",
+      "value": 0.0367
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB9.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620955,
+      "uncertainty": 0.0010831941608040543,
+      "unit": "",
+      "value": 0.0119
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB14.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620956,
+      "uncertainty": 0.0013101758597989814,
+      "unit": "",
+      "value": 0.0178
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB16.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620957,
+      "uncertainty": 0.001166172432533028,
+      "unit": "",
+      "value": 0.0139
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB1.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620958,
+      "uncertainty": 0.00225172750891399,
+      "unit": "",
+      "value": 0.056
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB3.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620959,
+      "uncertainty": 0.0006318874504213548,
+      "unit": "",
+      "value": 0.004
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB1.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620960,
+      "uncertainty": 0.0007106186147294482,
+      "unit": "",
+      "value": 0.0051
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB10.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620961,
+      "uncertainty": 0.0009000806816613726,
+      "unit": "",
+      "value": 0.98335
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB12.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620962,
+      "uncertainty": 0.003308877680362332,
+      "unit": "",
+      "value": 0.1213
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB16.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620963,
+      "uncertainty": 0.0008173154443664943,
+      "unit": "",
+      "value": 0.98615
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB15.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620964,
+      "uncertainty": 0.0016058252413011795,
+      "unit": "",
+      "value": 0.026
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure.constant.QB8.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620965,
+      "uncertainty": 0.0008207298215612736,
+      "unit": "",
+      "value": 0.007
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB18.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620966,
+      "uncertainty": 0.001089370952247213,
+      "unit": "",
+      "value": 0.0121
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB9.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620967,
+      "uncertainty": 0.0010331467962976031,
+      "unit": "",
+      "value": 0.97775
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB5.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620968,
+      "uncertainty": 0.0008371579958406896,
+      "unit": "",
+      "value": 0.0071
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB7.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620969,
+      "uncertainty": 0.0015576798694211815,
+      "unit": "",
+      "value": 0.0254
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB9.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620970,
+      "uncertainty": 0.0012101978137478186,
+      "unit": "",
+      "value": 0.0145
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB10.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620971,
+      "uncertainty": 0.0010293759787366324,
+      "unit": "",
+      "value": 0.0107
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB19.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620972,
+      "uncertainty": 0.0010285925956859696,
+      "unit": "",
+      "value": 0.9778
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB3.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620973,
+      "uncertainty": 0.0020111483350563697,
+      "unit": "",
+      "value": 0.0427
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB19.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620974,
+      "uncertainty": 0.0015789443947143928,
+      "unit": "",
+      "value": 0.0257
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB6.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620975,
+      "uncertainty": 0.001830262716770464,
+      "unit": "",
+      "value": 0.0338
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB18.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620976,
+      "uncertainty": 0.0010969216062691077,
+      "unit": "",
+      "value": 0.97585
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB3.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620977,
+      "uncertainty": 0.0010434528469940563,
+      "unit": "",
+      "value": 0.97705
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB14.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620978,
+      "uncertainty": 0.000808390767636543,
+      "unit": "",
+      "value": 0.98665
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB12.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620979,
+      "uncertainty": 0.001771433672255329,
+      "unit": "",
+      "value": 0.92865
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB20.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620980,
+      "uncertainty": 0.00099000624462677,
+      "unit": "",
+      "value": 0.0096
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB16.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620981,
+      "uncertainty": 0.0009104506771374264,
+      "unit": "",
+      "value": 0.9832
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB1.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620982,
+      "uncertainty": 0.0013188413283636523,
+      "unit": "",
+      "value": 0.9636
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB9.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620983,
+      "uncertainty": 0.0016748105750800607,
+      "unit": "",
+      "value": 0.03
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB2.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620984,
+      "uncertainty": 0.0013854467835323029,
+      "unit": "",
+      "value": 0.02
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB8.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620985,
+      "uncertainty": 0.0007703650210127664,
+      "unit": "",
+      "value": 0.006
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB15.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620986,
+      "uncertainty": 0.0016018144260806222,
+      "unit": "",
+      "value": 0.0264
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB10.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620987,
+      "uncertainty": 0.0013869433349636192,
+      "unit": "",
+      "value": 0.0204
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB8.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620988,
+      "uncertainty": 0.0008735001946193248,
+      "unit": "",
+      "value": 0.9842
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB4.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620989,
+      "uncertainty": 0.0007517840285613947,
+      "unit": "",
+      "value": 0.0057
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB4.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620990,
+      "uncertainty": 0.001135048282629422,
+      "unit": "",
+      "value": 0.97325
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB20.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620991,
+      "uncertainty": 0.000825216189249824,
+      "unit": "",
+      "value": 0.98625
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB2.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620992,
+      "uncertainty": 0.000932095080986913,
+      "unit": "",
+      "value": 0.0089
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB16.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620993,
+      "uncertainty": 0.0014452401864050142,
+      "unit": "",
+      "value": 0.0211
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB14.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620994,
+      "uncertainty": 0.0011454174184112951,
+      "unit": "",
+      "value": 0.0133
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB13.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620995,
+      "uncertainty": 0.0013721469295960992,
+      "unit": "",
+      "value": 0.019
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB14.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620996,
+      "uncertainty": 0.0011410527903651085,
+      "unit": "",
+      "value": 0.0134
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB1.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620997,
+      "uncertainty": 0.002545104455145213,
+      "unit": "",
+      "value": 0.068
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB11.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620998,
+      "uncertainty": 0.00130188571602887,
+      "unit": "",
+      "value": 0.0168
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB17.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17620999,
+      "uncertainty": 0.0018459258679589493,
+      "unit": "",
+      "value": 0.0345
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB10.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621000,
+      "uncertainty": 0.0008636009958308301,
+      "unit": "",
+      "value": 0.98445
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB13.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621001,
+      "uncertainty": 0.0009275432982885492,
+      "unit": "",
+      "value": 0.98265
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB19.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621002,
+      "uncertainty": 0.001318690831848012,
+      "unit": "",
+      "value": 0.0187
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB7.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621003,
+      "uncertainty": 0.0011825998775579168,
+      "unit": "",
+      "value": 0.0142
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB16.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621004,
+      "uncertainty": 0.0011076834139771132,
+      "unit": "",
+      "value": 0.0125
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB8.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621005,
+      "uncertainty": 0.00156797579522134,
+      "unit": "",
+      "value": 0.0256
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB20.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621006,
+      "uncertainty": 0.0013205357517310937,
+      "unit": "",
+      "value": 0.0179
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB13.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621007,
+      "uncertainty": 0.0012484226385323202,
+      "unit": "",
+      "value": 0.0157
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB17.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621008,
+      "uncertainty": 0.001289564947414437,
+      "unit": "",
+      "value": 0.0162
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB1.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621009,
+      "uncertainty": 0.0006926854336565769,
+      "unit": "",
+      "value": 0.0048
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB6.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621010,
+      "uncertainty": 0.000989957073614811,
+      "unit": "",
+      "value": 0.0101
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB6.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621011,
+      "uncertainty": 0.0010404177790676206,
+      "unit": "",
+      "value": 0.97805
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB5.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621012,
+      "uncertainty": 0.0018078626805153107,
+      "unit": "",
+      "value": 0.0333
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB12.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621013,
+      "uncertainty": 0.001579587024003426,
+      "unit": "",
+      "value": 0.0259
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB4.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621014,
+      "uncertainty": 0.0021419988772172593,
+      "unit": "",
+      "value": 0.0478
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB11.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621015,
+      "uncertainty": 0.0009492374347337978,
+      "unit": "",
+      "value": 0.9822
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB15.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621016,
+      "uncertainty": 0.0009172985555423052,
+      "unit": "",
+      "value": 0.0084
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB17.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621017,
+      "uncertainty": 0.0011258796631523282,
+      "unit": "",
+      "value": 0.97465
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB2.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621018,
+      "uncertainty": 0.0008349047894820107,
+      "unit": "",
+      "value": 0.98555
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB18.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621019,
+      "uncertainty": 0.0019042633666591384,
+      "unit": "",
+      "value": 0.0362
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB7.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621020,
+      "uncertainty": 0.0009778687342890135,
+      "unit": "",
+      "value": 0.9802
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB5.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621021,
+      "uncertainty": 0.0009961426832537602,
+      "unit": "",
+      "value": 0.9798
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB3.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621022,
+      "uncertainty": 0.0005571873562815293,
+      "unit": "",
+      "value": 0.0032
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB11.error_0_to_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621023,
+      "uncertainty": 0.0013817743710172075,
+      "unit": "",
+      "value": 0.0188
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB15.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621024,
+      "uncertainty": 0.0009229363596153302,
+      "unit": "",
+      "value": 0.9826
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.ssro.measure_fidelity.constant.QB12.error_1_to_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621025,
+      "uncertainty": 0.0031712479963572704,
+      "unit": "",
+      "value": 0.1168
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB1.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621026,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.967529296875
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB1.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621027,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.879906671743259
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB1.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621028,
+      "uncertainty": 0.003499309798740099,
+      "unit": "",
+      "value": 0.9347984790802002
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB1.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621029,
+      "uncertainty": 0.0052930741004694765,
+      "unit": "",
+      "value": 0.7441940307617188
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB2.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621030,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.989501953125
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB2.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621031,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9619605169236014
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB2.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621032,
+      "uncertainty": 0.0018315195381904644,
+      "unit": "",
+      "value": 0.9788885116577148
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB2.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621033,
+      "uncertainty": 0.003617461991383779,
+      "unit": "",
+      "value": 0.9072494506835938
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB3.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621034,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.976806640625
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB3.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621035,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.8924472378059927
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB3.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621036,
+      "uncertainty": 0.0031795986739040784,
+      "unit": "",
+      "value": 0.9481955766677856
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB3.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621037,
+      "uncertainty": 0.005317800739022642,
+      "unit": "",
+      "value": 0.7718633413314819
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB4.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621038,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9736328125
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB4.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621039,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.902354100090317
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB4.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621040,
+      "uncertainty": 0.0033103742757758354,
+      "unit": "",
+      "value": 0.9457768201828004
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB4.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621041,
+      "uncertainty": 0.004925630038421842,
+      "unit": "",
+      "value": 0.7853087186813354
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB5.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621042,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.979248046875
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB5.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621043,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.941811012533446
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB5.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621044,
+      "uncertainty": 0.0029245340199256773,
+      "unit": "",
+      "value": 0.9556937217712402
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB5.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621045,
+      "uncertainty": 0.003859291168523388,
+      "unit": "",
+      "value": 0.8600149154663086
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB6.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621046,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9769287109375
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB6.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621047,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.923097972856054
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB6.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621048,
+      "uncertainty": 0.0028150871027411476,
+      "unit": "",
+      "value": 0.9551477432250975
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB6.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621049,
+      "uncertainty": 0.004604166047429235,
+      "unit": "",
+      "value": 0.8240431547164917
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB7.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621050,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9786376953125
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB7.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621051,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9651270290081688
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB7.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621052,
+      "uncertainty": 0.002191507866313061,
+      "unit": "",
+      "value": 0.9662322998046876
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB7.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621053,
+      "uncertainty": 0.0031018425163673096,
+      "unit": "",
+      "value": 0.8894656896591187
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB8.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621054,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9873046875
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB8.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621055,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9544837822710036
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB8.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621056,
+      "uncertainty": 0.001994939262896498,
+      "unit": "",
+      "value": 0.9769496917724608
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB8.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621057,
+      "uncertainty": 0.003889081890091086,
+      "unit": "",
+      "value": 0.8883620500564575
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB9.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621058,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.981689453125
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB9.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621059,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9638092174550472
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB9.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621060,
+      "uncertainty": 0.002487583155708277,
+      "unit": "",
+      "value": 0.964185118675232
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB9.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621061,
+      "uncertainty": 0.00302983972643292,
+      "unit": "",
+      "value": 0.8989620208740234
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB10.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621062,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.979248046875
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB10.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621063,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.967707998364112
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB10.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621064,
+      "uncertainty": 0.0020594636574535375,
+      "unit": "",
+      "value": 0.9618091583251952
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB10.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621065,
+      "uncertainty": 0.0030464798915918125,
+      "unit": "",
+      "value": 0.9008978605270386
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB11.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621066,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9803466796875
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB11.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621067,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9732496711008614
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB11.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621068,
+      "uncertainty": 0.0016376322370287525,
+      "unit": "",
+      "value": 0.9718399047851562
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB11.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621069,
+      "uncertainty": 0.0029381976504263023,
+      "unit": "",
+      "value": 0.9121160507202148
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB12.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621070,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.945556640625
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB12.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621071,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.8987214732935915
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB12.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621072,
+      "uncertainty": 0.004159047589553805,
+      "unit": "",
+      "value": 0.8867244720458984
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB12.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621073,
+      "uncertainty": 0.004071587704418252,
+      "unit": "",
+      "value": 0.7735692262649536
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB13.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621074,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.982666015625
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB13.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621075,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9729121437827672
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB13.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621076,
+      "uncertainty": 0.001785234699378748,
+      "unit": "",
+      "value": 0.9736824035644532
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB13.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621077,
+      "uncertainty": 0.0028932566453267173,
+      "unit": "",
+      "value": 0.911691188812256
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB14.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621078,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9852294921875
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB14.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621079,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9722306040411544
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB14.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621080,
+      "uncertainty": 0.0014936228291941077,
+      "unit": "",
+      "value": 0.9694697856903076
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB14.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621081,
+      "uncertainty": 0.003151064275922961,
+      "unit": "",
+      "value": 0.9261932373046876
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB15.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621082,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.97998046875
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB15.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621083,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.951041163886853
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB15.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621084,
+      "uncertainty": 0.0023747959380543316,
+      "unit": "",
+      "value": 0.9617490768432616
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB15.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621085,
+      "uncertainty": 0.003781781815608692,
+      "unit": "",
+      "value": 0.875460147857666
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB16.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621086,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.986328125
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB16.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621087,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9707704661819392
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB16.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621088,
+      "uncertainty": 0.0012679925544843952,
+      "unit": "",
+      "value": 0.9794447422027588
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB16.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621089,
+      "uncertainty": 0.003301233271075354,
+      "unit": "",
+      "value": 0.9122488498687744
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB17.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621090,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9769287109375
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB17.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621091,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9557744193505784
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB17.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621092,
+      "uncertainty": 0.0027020414358122657,
+      "unit": "",
+      "value": 0.9607731103897096
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB17.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621093,
+      "uncertainty": 0.003276243435099665,
+      "unit": "",
+      "value": 0.8707370758056641
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB18.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621094,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.97607421875
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB18.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621095,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9592769501905208
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB18.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621096,
+      "uncertainty": 0.0024030240351145876,
+      "unit": "",
+      "value": 0.9594054222106934
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB18.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621097,
+      "uncertainty": 0.003285145487091968,
+      "unit": "",
+      "value": 0.8808197975158691
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB19.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621098,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.979248046875
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB19.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621099,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.9563088003254204
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB19.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621100,
+      "uncertainty": 0.0017765467555848134,
+      "unit": "",
+      "value": 0.964970588684082
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB19.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621101,
+      "uncertainty": 0.003819518846076957,
+      "unit": "",
+      "value": 0.8860471248626709
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB20.fidelity",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621102,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.98193359375
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB20.repeatability",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621103,
+      "uncertainty": null,
+      "unit": "",
+      "value": 0.970373024017665
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB20.qndness_0",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621104,
+      "uncertainty": 0.0017843695111544623,
+      "unit": "",
+      "value": 0.9722464084625244
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.qndness.measure.constant.QB20.qndness_1",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621105,
+      "uncertainty": 0.0030503233749286087,
+      "unit": "",
+      "value": 0.9039465188980104
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB2__QB5.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621106,
+      "uncertainty": 0.0001568990304761025,
+      "unit": "",
+      "value": 0.9884665119046842
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB2__QB5.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621107,
+      "uncertainty": 0.0002723132744521099,
+      "unit": "",
+      "value": 0.9953997706697036
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB9__QB14.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621108,
+      "uncertainty": 0.00016251426168236268,
+      "unit": "",
+      "value": 0.9874540819344766
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB14__QB9.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621109,
+      "uncertainty": 0.00026696663570514005,
+      "unit": "",
+      "value": 0.9964934087657996
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB11__QB16.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621110,
+      "uncertainty": 0.00018911427753237896,
+      "unit": "",
+      "value": 0.9901660366488234
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB16__QB11.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621111,
+      "uncertainty": 0.0003423547562820826,
+      "unit": "",
+      "value": 0.9952066851439234
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB3__QB8.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621112,
+      "uncertainty": 0.00028250240780456915,
+      "unit": "",
+      "value": 0.98004500214291
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB8__QB3.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621113,
+      "uncertainty": 0.0004842949723200421,
+      "unit": "",
+      "value": 0.9926945719474488
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB5__QB10.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621114,
+      "uncertainty": 0.0001816129156938625,
+      "unit": "",
+      "value": 0.9854084553300576
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB10__QB5.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621115,
+      "uncertainty": 0.000303490224042422,
+      "unit": "",
+      "value": 0.9954011652183314
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB7__QB12.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621116,
+      "uncertainty": 0.0005696106260556697,
+      "unit": "",
+      "value": 0.9837340096843936
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB12__QB7.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621117,
+      "uncertainty": 0.0009607776418165356,
+      "unit": "",
+      "value": 0.9945676131746536
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB14__QB18.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621118,
+      "uncertainty": 0.00012155968810384352,
+      "unit": "",
+      "value": 0.9905687853720516
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB14__QB18.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621119,
+      "uncertainty": 0.0002099000431249589,
+      "unit": "",
+      "value": 0.9963939801469482
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB16__QB20.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621120,
+      "uncertainty": 0.000191785338725386,
+      "unit": "",
+      "value": 0.9880297309634156
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB16__QB20.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621121,
+      "uncertainty": 0.0003339200407270218,
+      "unit": "",
+      "value": 0.9951366860924138
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB1__QB4.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621122,
+      "uncertainty": 0.0011011710767231304,
+      "unit": "",
+      "value": 0.955341913029458
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB4__QB1.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621123,
+      "uncertainty": 0.0019024353151737968,
+      "unit": "",
+      "value": 0.984471023346577
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB8__QB13.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621124,
+      "uncertainty": 0.00011292701087180844,
+      "unit": "",
+      "value": 0.9911886696084324
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB8__QB13.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621125,
+      "uncertainty": 0.00019740449700711288,
+      "unit": "",
+      "value": 0.9964277027231728
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB10__QB15.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621126,
+      "uncertainty": 0.00013133981736197613,
+      "unit": "",
+      "value": 0.990462775735285
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB10__QB15.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621127,
+      "uncertainty": 0.00023072885870878683,
+      "unit": "",
+      "value": 0.995994025900072
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB12__QB17.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621128,
+      "uncertainty": 0.0005641795694619868,
+      "unit": "",
+      "value": 0.9848509657867368
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB12__QB17.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621129,
+      "uncertainty": 0.0008813057218195053,
+      "unit": "",
+      "value": 0.9974543234649902
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB4__QB9.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621130,
+      "uncertainty": 0.0005017658598699746,
+      "unit": "",
+      "value": 0.9645598889003622
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB4__QB9.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621131,
+      "uncertainty": 0.0008327529736345953,
+      "unit": "",
+      "value": 0.990615711598224
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB6__QB11.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621132,
+      "uncertainty": 0.0004594408681151974,
+      "unit": "",
+      "value": 0.9870381960825332
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB6__QB11.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621133,
+      "uncertainty": 0.0008006262132219294,
+      "unit": "",
+      "value": 0.9947034999103403
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB15__QB19.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621134,
+      "uncertainty": 0.0004969683628754221,
+      "unit": "",
+      "value": 0.9760970475588596
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB19__QB15.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621135,
+      "uncertainty": 0.000852844397493413,
+      "unit": "",
+      "value": 0.9913124458378162
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB5__QB6.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621136,
+      "uncertainty": 0.0005454481115861224,
+      "unit": "",
+      "value": 0.9831226382674196
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB6__QB5.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621137,
+      "uncertainty": 0.0009115904950571237,
+      "unit": "",
+      "value": 0.9947221198027824
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB8__QB9.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621138,
+      "uncertainty": 0.0001589844559385909,
+      "unit": "",
+      "value": 0.9903540314760324
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB8__QB9.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621139,
+      "uncertainty": 0.00031049169887729857,
+      "unit": "",
+      "value": 0.993642732241532
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB15__QB16.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621140,
+      "uncertainty": 0.0001548003589329325,
+      "unit": "",
+      "value": 0.9892996482063005
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB16__QB15.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621141,
+      "uncertainty": 0.00027028522010937153,
+      "unit": "",
+      "value": 0.9956064162088604
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB1__QB2.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621142,
+      "uncertainty": 0.0004703657330078791,
+      "unit": "",
+      "value": 0.9846956834978132
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB2__QB1.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621143,
+      "uncertainty": 0.0008032360524016057,
+      "unit": "",
+      "value": 0.9944525964661616
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB6__QB7.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621144,
+      "uncertainty": 0.00035686079301723925,
+      "unit": "",
+      "value": 0.9883607643110272
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB6__QB7.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621145,
+      "uncertainty": 0.0006043526582263458,
+      "unit": "",
+      "value": 0.9959807332805756
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB9__QB10.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621146,
+      "uncertainty": 0.0001261764970933988,
+      "unit": "",
+      "value": 0.9897046679364347
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB10__QB9.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621147,
+      "uncertainty": 0.000220498525934958,
+      "unit": "",
+      "value": 0.9957640407041968
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB16__QB17.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621148,
+      "uncertainty": 0.000203035942164076,
+      "unit": "",
+      "value": 0.9876752961522376
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB16__QB17.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621149,
+      "uncertainty": 0.00034721944332334734,
+      "unit": "",
+      "value": 0.9954775820685146
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB18__QB19.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621150,
+      "uncertainty": 0.00011765427831884851,
+      "unit": "",
+      "value": 0.992011528118806
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB19__QB18.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621151,
+      "uncertainty": 0.0001973317983506666,
+      "unit": "",
+      "value": 0.9974976380163892
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB3__QB4.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621152,
+      "uncertainty": 0.0006764279365170851,
+      "unit": "",
+      "value": 0.9542842537040688
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB4__QB3.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621153,
+      "uncertainty": 0.0011273770353877595,
+      "unit": "",
+      "value": 0.9884163287741836
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB10__QB11.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621154,
+      "uncertainty": 0.00014082245321151443,
+      "unit": "",
+      "value": 0.9897574652333168
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB10__QB11.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621155,
+      "uncertainty": 0.0002418083029425376,
+      "unit": "",
+      "value": 0.9961781256373458
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB13__QB14.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621156,
+      "uncertainty": 0.0002288301570260308,
+      "unit": "",
+      "value": 0.9851964522159892
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB14__QB13.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621157,
+      "uncertainty": 0.00041502445356636774,
+      "unit": "",
+      "value": 0.9926118859476932
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB19__QB20.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621158,
+      "uncertainty": 0.0001658185936024627,
+      "unit": "",
+      "value": 0.9901365491798224
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB19__QB20.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621159,
+      "uncertainty": 0.0002889977061000828,
+      "unit": "",
+      "value": 0.9960135859382186
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB4__QB5.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621160,
+      "uncertainty": 0.0005962970313908599,
+      "unit": "",
+      "value": 0.9599514423301908
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB4__QB5.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621161,
+      "uncertainty": 0.00100890852597684,
+      "unit": "",
+      "value": 0.987857449225152
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB11__QB12.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621162,
+      "uncertainty": 0.0007911136356355763,
+      "unit": "",
+      "value": 0.9813613788218628
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB12__QB11.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621163,
+      "uncertainty": 0.001269084550845741,
+      "unit": "",
+      "value": 0.9959139793997648
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.uz_cz.QB14__QB15.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621164,
+      "uncertainty": 0.0002944894118623139,
+      "unit": "",
+      "value": 0.9802173658166392
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.irb.cz.slepian_crf.QB14__QB15.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621165,
+      "uncertainty": 0.0005436126866796324,
+      "unit": "",
+      "value": 0.989337987464616
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB1.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621166,
+      "uncertainty": 0.00021288201061230277,
+      "unit": "",
+      "value": 0.9970492138903846
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB1.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621167,
+      "uncertainty": 0.00009825323566721668,
+      "unit": "",
+      "value": 0.9986380987186392
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB3.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621168,
+      "uncertainty": 0.00012067071388273736,
+      "unit": "",
+      "value": 0.9955420247868852
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB3.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621169,
+      "uncertainty": 0.00005569417563818648,
+      "unit": "",
+      "value": 0.9979424729785624
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB5.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621170,
+      "uncertainty": 0.00006314150253211242,
+      "unit": "",
+      "value": 0.9976863253995648
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB5.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621171,
+      "uncertainty": 0.000029142231937898043,
+      "unit": "",
+      "value": 0.9989321501844144
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB7.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621172,
+      "uncertainty": 0.00020035934708000728,
+      "unit": "",
+      "value": 0.9948686002384884
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB7.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621173,
+      "uncertainty": 0.0000924735448061572,
+      "unit": "",
+      "value": 0.9976316616485332
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB9.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621174,
+      "uncertainty": 0.000029790855521191316,
+      "unit": "",
+      "value": 0.9986424534985436
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB9.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621175,
+      "uncertainty": 0.000013749625625165224,
+      "unit": "",
+      "value": 0.999373440076251
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB11.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621176,
+      "uncertainty": 0.00003308682041469224,
+      "unit": "",
+      "value": 0.9989070760191796
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB11.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621177,
+      "uncertainty": 0.000015270840191396418,
+      "unit": "",
+      "value": 0.9994955735473136
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB13.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621178,
+      "uncertainty": 0.00005384376503181731,
+      "unit": "",
+      "value": 0.9984304847752884
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB13.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621179,
+      "uncertainty": 0.000024850968476223375,
+      "unit": "",
+      "value": 0.9992756083578254
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB15.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621180,
+      "uncertainty": 0.000022580224494970103,
+      "unit": "",
+      "value": 0.998926986564258
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB15.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621181,
+      "uncertainty": 0.000010421642074601588,
+      "unit": "",
+      "value": 0.9995047630296576
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB17.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621182,
+      "uncertainty": 0.000026811097001858997,
+      "unit": "",
+      "value": 0.9987495591083227
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB17.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621183,
+      "uncertainty": 0.000012374352462396462,
+      "unit": "",
+      "value": 0.9994228734346106
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB18.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621184,
+      "uncertainty": 0.000012923909389625748,
+      "unit": "",
+      "value": 0.999195982105876
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB18.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621185,
+      "uncertainty": 0.000005964881256750345,
+      "unit": "",
+      "value": 0.9996289148180968
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB20.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621186,
+      "uncertainty": 0.000016111518201922337,
+      "unit": "",
+      "value": 0.9989304634116348
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB20.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621187,
+      "uncertainty": 0.000007436085323964156,
+      "unit": "",
+      "value": 0.9995063677284468
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB2.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621188,
+      "uncertainty": 0.000035342579983294004,
+      "unit": "",
+      "value": 0.9983832257727938
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB2.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621189,
+      "uncertainty": 0.00001631195999228954,
+      "unit": "",
+      "value": 0.9992537965105204
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB4.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621190,
+      "uncertainty": 0.00024092776643623337,
+      "unit": "",
+      "value": 0.9926472819621218
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB4.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621191,
+      "uncertainty": 0.00011119743066287696,
+      "unit": "",
+      "value": 0.9966064378286716
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB6.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621192,
+      "uncertainty": 0.0001574981237016137,
+      "unit": "",
+      "value": 0.9971165331738236
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB6.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621193,
+      "uncertainty": 0.0000726914417084371,
+      "unit": "",
+      "value": 0.9986691691571494
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB8.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621194,
+      "uncertainty": 0.000029930164603452277,
+      "unit": "",
+      "value": 0.9988588260007988
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB8.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621195,
+      "uncertainty": 0.000013813922124670282,
+      "unit": "",
+      "value": 0.9994733043080608
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB10.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621196,
+      "uncertainty": 0.00004891111251755374,
+      "unit": "",
+      "value": 0.9984366716875136
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB10.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621197,
+      "uncertainty": 0.000022574359623486343,
+      "unit": "",
+      "value": 0.9992784638557756
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB12.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621198,
+      "uncertainty": 0.0002524471852542441,
+      "unit": "",
+      "value": 0.9909032065907118
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB12.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621199,
+      "uncertainty": 0.00011651408550195884,
+      "unit": "",
+      "value": 0.995801479964944
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB14.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621200,
+      "uncertainty": 0.000026370063468952973,
+      "unit": "",
+      "value": 0.998742554570906
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB14.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621201,
+      "uncertainty": 0.000012170798524132144,
+      "unit": "",
+      "value": 0.9994196405711874
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB16.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621202,
+      "uncertainty": 0.000021563174071530106,
+      "unit": "",
+      "value": 0.9991747542227644
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB16.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621203,
+      "uncertainty": 0.000009952234186860048,
+      "unit": "",
+      "value": 0.9996191173335836
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.clifford.xy_sx.QB19.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621204,
+      "uncertainty": 0.00002000489712140087,
+      "unit": "",
+      "value": 0.999088508313185
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "metrics.rb.prx.drag_crf_sx.QB19.fidelity:par=d2",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621205,
+      "uncertainty": 0.000009233029440646557,
+      "unit": "",
+      "value": 0.9995793115291622
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB7.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621206,
+      "uncertainty": 0.000003852496556451128,
+      "unit": "s",
+      "value": 0.00004316472703425613
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB20.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621207,
+      "uncertainty": 0.0000023109089079870195,
+      "unit": "s",
+      "value": 0.00004528644142540762
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB13.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621208,
+      "uncertainty": 0.000003210669683235914,
+      "unit": "s",
+      "value": 0.000043385431624982126
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB9.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621209,
+      "uncertainty": 0.00000520262983448,
+      "unit": "s",
+      "value": 0.00003265605398002587
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB17.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621210,
+      "uncertainty": 0.000005267905791001329,
+      "unit": "s",
+      "value": 0.000047886834618121965
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB11.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621211,
+      "uncertainty": 0.0000024404224006293424,
+      "unit": "s",
+      "value": 0.00005240263769738416
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB1.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621212,
+      "uncertainty": 0.000003182947340484793,
+      "unit": "s",
+      "value": 0.000015837624532448053
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB18.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621213,
+      "uncertainty": 0.0000014856645546317557,
+      "unit": "s",
+      "value": 0.00004471198194072403
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB3.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621214,
+      "uncertainty": 0.0000010235337372578537,
+      "unit": "s",
+      "value": 0.000011469354192537551
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB5.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621215,
+      "uncertainty": 0.000008173078325414632,
+      "unit": "s",
+      "value": 0.00002864745133107572
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB15.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621216,
+      "uncertainty": 0.0000035630474325378517,
+      "unit": "s",
+      "value": 0.000051741633121729866
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB16.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621217,
+      "uncertainty": 0.000002578057399054619,
+      "unit": "s",
+      "value": 0.00005123422654670538
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB12.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621218,
+      "uncertainty": 0.000001603984596858532,
+      "unit": "s",
+      "value": 0.000030970034465102176
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB2.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621219,
+      "uncertainty": 0.0000016871848721828633,
+      "unit": "s",
+      "value": 0.00003200101742242718
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB19.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621220,
+      "uncertainty": 0.000003284712626431657,
+      "unit": "s",
+      "value": 0.00004518852532168514
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB6.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621221,
+      "uncertainty": 0.0000031561539852056293,
+      "unit": "s",
+      "value": 0.000032275680087086485
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB10.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621222,
+      "uncertainty": 0.000005703776128221255,
+      "unit": "s",
+      "value": 0.000045082872985465024
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB14.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621223,
+      "uncertainty": 0.0000024415269476703625,
+      "unit": "s",
+      "value": 0.00003443273681139145
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB4.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621224,
+      "uncertainty": 0.0000015343311032098252,
+      "unit": "s",
+      "value": 0.00002872587975327754
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB8.t1_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621225,
+      "uncertainty": 0.0000017710997075673223,
+      "unit": "s",
+      "value": 0.000027981876145509217
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB18.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621226,
+      "uncertainty": 8.655993029211249e-7,
+      "unit": "s",
+      "value": 0.000011694991374838772
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB20.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621227,
+      "uncertainty": 0.0000013901167536763689,
+      "unit": "s",
+      "value": 0.000025167474778011676
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB5.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621228,
+      "uncertainty": 5.50154967463999e-7,
+      "unit": "s",
+      "value": 0.000007905847164186676
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB17.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621229,
+      "uncertainty": 7.597714647389963e-7,
+      "unit": "s",
+      "value": 0.000014461201887676924
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB1.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621230,
+      "uncertainty": 3.670641951281938e-7,
+      "unit": "s",
+      "value": 0.000004189291661481064
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB9.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621231,
+      "uncertainty": 8.923861658672379e-7,
+      "unit": "s",
+      "value": 0.0000110266095445274
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB7.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621232,
+      "uncertainty": 6.189545070892558e-7,
+      "unit": "s",
+      "value": 0.000009365199279438294
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB13.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621233,
+      "uncertainty": 7.157343798521715e-7,
+      "unit": "s",
+      "value": 0.00001392444389330904
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB11.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621234,
+      "uncertainty": 6.727120032360202e-7,
+      "unit": "s",
+      "value": 0.000011896271899228389
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB15.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621235,
+      "uncertainty": 6.910566672271976e-7,
+      "unit": "s",
+      "value": 0.000013039380486132516
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB3.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621236,
+      "uncertainty": 7.030020133829083e-7,
+      "unit": "s",
+      "value": 0.000005841130323395048
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB20.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621237,
+      "uncertainty": 0.000002727291842110018,
+      "unit": "s",
+      "value": 0.000034140610920384554
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB18.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621238,
+      "uncertainty": 0.0000013570682465039451,
+      "unit": "s",
+      "value": 0.000023654128596862357
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB13.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621239,
+      "uncertainty": 0.000002152029034558532,
+      "unit": "s",
+      "value": 0.00002542997488655615
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB3.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621240,
+      "uncertainty": 0.0000011284357203747526,
+      "unit": "s",
+      "value": 0.00000841854863661371
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB5.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621241,
+      "uncertainty": 0.0000011621439628174872,
+      "unit": "s",
+      "value": 0.000017710962954237225
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB1.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621242,
+      "uncertainty": 0.0000012777657837016763,
+      "unit": "s",
+      "value": 0.000012798247372418868
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB17.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621243,
+      "uncertainty": 0.0000017952377600812736,
+      "unit": "s",
+      "value": 0.000029889845458973703
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB15.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621244,
+      "uncertainty": 0.0000022889772507163894,
+      "unit": "s",
+      "value": 0.000030434134110692366
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB7.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621245,
+      "uncertainty": 0.0000012742053999854373,
+      "unit": "s",
+      "value": 0.000019012532760659617
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB9.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621246,
+      "uncertainty": 0.0000017128007492713224,
+      "unit": "s",
+      "value": 0.000019615040162456268
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB11.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621247,
+      "uncertainty": 0.000001423618667898675,
+      "unit": "s",
+      "value": 0.000023804595503298817
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB6.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621248,
+      "uncertainty": 5.933841197855014e-7,
+      "unit": "s",
+      "value": 0.000004537652411352506
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB4.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621249,
+      "uncertainty": 1.5942935034969585e-7,
+      "unit": "s",
+      "value": 0.000002564829728397973
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB19.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621250,
+      "uncertainty": 3.3644026875056514e-7,
+      "unit": "s",
+      "value": 0.000008170892023177926
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB14.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621251,
+      "uncertainty": 4.04086210033693e-7,
+      "unit": "s",
+      "value": 0.000008134062842674793
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB10.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621252,
+      "uncertainty": 4.611219393103685e-7,
+      "unit": "s",
+      "value": 0.00000773982761390943
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB2.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621253,
+      "uncertainty": 5.394711543498928e-7,
+      "unit": "s",
+      "value": 0.000007545807629002284
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB8.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621254,
+      "uncertainty": 5.511463032917919e-7,
+      "unit": "s",
+      "value": 0.000008990645362287226
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB16.t2_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621255,
+      "uncertainty": 4.388606160407262e-7,
+      "unit": "s",
+      "value": 0.000008200484243827897
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB16.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621256,
+      "uncertainty": 0.0000010612094552575698,
+      "unit": "s",
+      "value": 0.000021586647135065458
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB2.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621257,
+      "uncertainty": 7.187595364669763e-7,
+      "unit": "s",
+      "value": 0.000014600468547803005
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB8.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621258,
+      "uncertainty": 0.0000013279782460251405,
+      "unit": "s",
+      "value": 0.000017395945597526664
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB14.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621259,
+      "uncertainty": 0.0000012833604921924905,
+      "unit": "s",
+      "value": 0.000020393043393754027
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB12.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621260,
+      "uncertainty": 0.0000015840983467847467,
+      "unit": "s",
+      "value": 0.000022916791435325393
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB10.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621261,
+      "uncertainty": 7.93232522115117e-7,
+      "unit": "s",
+      "value": 0.00001809727951536797
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB4.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621262,
+      "uncertainty": 9.572749760198434e-7,
+      "unit": "s",
+      "value": 0.000013447817989959132
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB6.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621263,
+      "uncertainty": 9.809831673416194e-7,
+      "unit": "s",
+      "value": 0.000014380599301463996
+    },
+    {
+      "created_timestamp": "2026-05-10T02:44:11.973311",
+      "dut_field": "characterization.model.QB19.t2_echo_time",
+      "invalid": false,
+      "modified_timestamp": "2026-05-10T02:44:11.973311",
+      "observation_id": 17621264,
+      "uncertainty": 0.0000011945299103893074,
+      "unit": "s",
+      "value": 0.00002455783841186744
+    }
+  ]
+}

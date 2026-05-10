@@ -1,0 +1,239 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-05-10T07:09:49.608565+00:00",
+  "backend": "garnet",
+  "N": 14,
+  "selection_policy": "selector_cost",
+  "cost": -6.554562812249079,
+  "layout_type": "custom",
+  "rejected": false,
+  "rejection_reasons": [],
+  "calibration_sha256": "f31d19e0418fe82f84a322c39d2eab745bb9f0a4c0e4a32fc0fe771c8a4a22e2",
+  "calibration_source_path": "/Users/daniel_eros/IT/Q/eth-qhack26-prep/ETHZ-QHACK26/final-1/qpus/Garnet/garnet_callibration.json",
+  "calibration_created_timestamp": "2026-05-10T02:44:12.426765Z",
+  "calibration_end_timestamp": "2026-05-10T02:44:12.494353Z",
+  "topology_source": "calibration",
+  "backend_edges_count": 0,
+  "calibration_edges_count": 30,
+  "graph_family": "chain",
+  "logical_graph": {
+    "color_classes": [
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "family": "chain",
+    "is_connected": true,
+    "is_star_like": false,
+    "is_two_colorable": true,
+    "name": "chain_14",
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  "logical_to_physical": {
+    "0": "QB2",
+    "1": "QB5",
+    "2": "QB6",
+    "3": "QB11",
+    "4": "QB10",
+    "5": "QB15",
+    "6": "QB16",
+    "7": "QB20",
+    "8": "QB19",
+    "9": "QB18",
+    "10": "QB14",
+    "11": "QB9",
+    "12": "QB8",
+    "13": "QB13"
+  },
+  "selected_physical_qubits": [
+    "QB2",
+    "QB5",
+    "QB6",
+    "QB11",
+    "QB10",
+    "QB15",
+    "QB16",
+    "QB20",
+    "QB19",
+    "QB18",
+    "QB14",
+    "QB9",
+    "QB8",
+    "QB13"
+  ],
+  "selected_physical_couplers": [
+    [
+      "QB2",
+      "QB5"
+    ],
+    [
+      "QB5",
+      "QB6"
+    ],
+    [
+      "QB6",
+      "QB11"
+    ],
+    [
+      "QB11",
+      "QB10"
+    ],
+    [
+      "QB10",
+      "QB15"
+    ],
+    [
+      "QB15",
+      "QB16"
+    ],
+    [
+      "QB16",
+      "QB20"
+    ],
+    [
+      "QB20",
+      "QB19"
+    ],
+    [
+      "QB19",
+      "QB18"
+    ],
+    [
+      "QB18",
+      "QB14"
+    ],
+    [
+      "QB14",
+      "QB9"
+    ],
+    [
+      "QB9",
+      "QB8"
+    ],
+    [
+      "QB8",
+      "QB13"
+    ]
+  ],
+  "score_components": {
+    "edge_cost": 0.06047092717897441,
+    "readout_cost": 0.7647705584137328,
+    "qnd_cost": 1.511947631835937,
+    "readout_bias_cost": 0.17720000000000002,
+    "logical_cz_layers": 2.0,
+    "estimated_cz_depth": 2.0,
+    "mean_stabilizer_weight": 2.857142857142857,
+    "max_stabilizer_weight": 3.0,
+    "bad_edge_penalty": 0.0,
+    "min_cz_fidelity": 0.993642732241532,
+    "mean_cz_fidelity": 0.9957084378502754,
+    "product_cz_fidelity": 0.9456182248111383,
+    "conservative_product_cz_fidelity": 0.9413211354814932,
+    "min_readout_fidelity": 0.97585,
+    "mean_readout_fidelity": 0.9819285714285714,
+    "product_readout_fidelity": 0.7746092115139098,
+    "conservative_product_readout_fidelity": 0.7643268380988099,
+    "one_qubit_product_fidelity": 0.9806938417179015,
+    "decoherence_survival_proxy": 1.0,
+    "expected_stabilizer_witness_proxy": 0.7055866701383976,
+    "weakest_edge": "QB9__QB8",
+    "weakest_edge_fidelity": 0.993642732241532,
+    "weakest_qubit": "QB18",
+    "weakest_readout_fidelity": 0.97585
+  },
+  "score_summary": {
+    "min_cz_fidelity": 0.993642732241532,
+    "mean_cz_fidelity": 0.9957084378502754,
+    "min_readout_fidelity": 0.97585,
+    "mean_readout_fidelity": 0.9819285714285714,
+    "expected_stabilizer_witness_proxy": 0.7055866701383976,
+    "expected_graph_fidelity_proxy": null,
+    "logical_cz_layers": 2.0,
+    "witness_standard_error_proxy": null,
+    "witness_z_margin_proxy": null
+  }
+}

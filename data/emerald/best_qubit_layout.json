@@ -1,0 +1,371 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-05-10T07:09:44.253686+00:00",
+  "backend": "emerald",
+  "N": 25,
+  "selection_policy": "selector_cost",
+  "cost": -15.09471283820842,
+  "layout_type": "custom",
+  "rejected": false,
+  "rejection_reasons": [],
+  "calibration_sha256": "58be1f952f6de0949beb5586a4d993610d1e03afdc5fc9c4ac27d6b97777ba5f",
+  "calibration_source_path": "/Users/daniel_eros/IT/Q/eth-qhack26-prep/ETHZ-QHACK26/final-1/qpus/Emerald/emerald_callibration.json",
+  "calibration_created_timestamp": "2026-05-09T06:35:38.196836Z",
+  "calibration_end_timestamp": "2026-05-09T06:35:38.280721Z",
+  "topology_source": "calibration",
+  "backend_edges_count": 0,
+  "calibration_edges_count": 81,
+  "graph_family": "chain",
+  "logical_graph": {
+    "color_classes": [
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        23,
+        24
+      ]
+    ],
+    "family": "chain",
+    "is_connected": true,
+    "is_star_like": false,
+    "is_two_colorable": true,
+    "name": "chain_25",
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "logical_to_physical": {
+    "0": "QB49",
+    "1": "QB53",
+    "2": "QB52",
+    "3": "QB48",
+    "4": "QB42",
+    "5": "QB34",
+    "6": "QB33",
+    "7": "QB25",
+    "8": "QB26",
+    "9": "QB18",
+    "10": "QB10",
+    "11": "QB11",
+    "12": "QB5",
+    "13": "QB1",
+    "14": "QB2",
+    "15": "QB6",
+    "16": "QB7",
+    "17": "QB13",
+    "18": "QB14",
+    "19": "QB22",
+    "20": "QB30",
+    "21": "QB29",
+    "22": "QB37",
+    "23": "QB45",
+    "24": "QB51"
+  },
+  "selected_physical_qubits": [
+    "QB49",
+    "QB53",
+    "QB52",
+    "QB48",
+    "QB42",
+    "QB34",
+    "QB33",
+    "QB25",
+    "QB26",
+    "QB18",
+    "QB10",
+    "QB11",
+    "QB5",
+    "QB1",
+    "QB2",
+    "QB6",
+    "QB7",
+    "QB13",
+    "QB14",
+    "QB22",
+    "QB30",
+    "QB29",
+    "QB37",
+    "QB45",
+    "QB51"
+  ],
+  "selected_physical_couplers": [
+    [
+      "QB49",
+      "QB53"
+    ],
+    [
+      "QB53",
+      "QB52"
+    ],
+    [
+      "QB52",
+      "QB48"
+    ],
+    [
+      "QB48",
+      "QB42"
+    ],
+    [
+      "QB42",
+      "QB34"
+    ],
+    [
+      "QB34",
+      "QB33"
+    ],
+    [
+      "QB33",
+      "QB25"
+    ],
+    [
+      "QB25",
+      "QB26"
+    ],
+    [
+      "QB26",
+      "QB18"
+    ],
+    [
+      "QB18",
+      "QB10"
+    ],
+    [
+      "QB10",
+      "QB11"
+    ],
+    [
+      "QB11",
+      "QB5"
+    ],
+    [
+      "QB5",
+      "QB1"
+    ],
+    [
+      "QB1",
+      "QB2"
+    ],
+    [
+      "QB2",
+      "QB6"
+    ],
+    [
+      "QB6",
+      "QB7"
+    ],
+    [
+      "QB7",
+      "QB13"
+    ],
+    [
+      "QB13",
+      "QB14"
+    ],
+    [
+      "QB14",
+      "QB22"
+    ],
+    [
+      "QB22",
+      "QB30"
+    ],
+    [
+      "QB30",
+      "QB29"
+    ],
+    [
+      "QB29",
+      "QB37"
+    ],
+    [
+      "QB37",
+      "QB45"
+    ],
+    [
+      "QB45",
+      "QB51"
+    ]
+  ],
+  "score_components": {
+    "edge_cost": 0.1610776057858383,
+    "readout_cost": 0.9583029227680472,
+    "qnd_cost": 2.143064856529236,
+    "readout_bias_cost": 0.22040000000000007,
+    "logical_cz_layers": 2.0,
+    "estimated_cz_depth": 2.0,
+    "mean_stabilizer_weight": 2.92,
+    "max_stabilizer_weight": 3.0,
+    "bad_edge_penalty": 0.0,
+    "min_cz_fidelity": 0.9824402301842774,
+    "mean_cz_fidelity": 0.9937907703763577,
+    "product_cz_fidelity": 0.8610282658705741,
+    "conservative_product_cz_fidelity": 0.8512260084804493,
+    "min_readout_fidelity": 0.97345,
+    "mean_readout_fidelity": 0.987548,
+    "product_readout_fidelity": 0.7308090960545439,
+    "conservative_product_readout_fidelity": 0.7167431145373385,
+    "one_qubit_product_fidelity": 0.9705980218738475,
+    "decoherence_survival_proxy": 1.0,
+    "expected_stabilizer_witness_proxy": 0.5921719284316567,
+    "weakest_edge": "QB14__QB22",
+    "weakest_edge_fidelity": 0.9824402301842774,
+    "weakest_qubit": "QB10",
+    "weakest_readout_fidelity": 0.97345
+  },
+  "score_summary": {
+    "min_cz_fidelity": 0.9824402301842774,
+    "mean_cz_fidelity": 0.9937907703763577,
+    "min_readout_fidelity": 0.97345,
+    "mean_readout_fidelity": 0.987548,
+    "expected_stabilizer_witness_proxy": 0.5921719284316567,
+    "expected_graph_fidelity_proxy": null,
+    "logical_cz_layers": 2.0,
+    "witness_standard_error_proxy": null,
+    "witness_z_margin_proxy": null
+  }
+}
